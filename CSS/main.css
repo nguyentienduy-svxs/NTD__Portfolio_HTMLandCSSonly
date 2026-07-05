@@ -1,0 +1,49 @@
+@import "theme.css";
+/* Chen file theme.css vao ben trong main.css tuc giong sao chep qua */
+@import "./sections/header.css";
+@import "./sections/about-me.css";
+@import "./sections/skills.css";
+@import "./sections/projects.css";
+@import "./sections/footer.css";
+
+*{
+    box-sizing: border-box;
+}
+
+:root{
+    font-size: var(--p-font-size);
+    line-height: var( --p-line-height);
+    letter-spacing: var(--p-letter-spacing);
+    font-family: "Chakra Petch", sans-serif; 
+    font-weight: 400;
+    font-style: normal;
+}
+
+.container{
+    margin: 0 auto;
+    max-width: 1536px; /*Cái này là cho biết trước độ rộng tối đa là 1536px nếu màn hình vẫn chưa ở điều kiện trong responsive như là màn hình đang 1700px thì buộc container chỉ là 1536px mà thui khi màn hình là bé hơn 1536px thì responsive kích hoạt khiến container chỉ có max-width: 1440px */
+    padding: 0 2rem;
+}
+
+/* Cấu hình cho layout này kia trang web, cấu hình trang web, layout bố cục */
+
+ 
+.section__title{
+    font-size: var(--h1-font-size);
+    line-height: var(--h1-line-height) ;
+    font-weight: bold;
+    color: var(--p-950);
+    text-transform: capitalize;
+}
+
+.section__description{
+    text-align: center;
+    max-width: 65ch;
+    color: var(--n-500);
+}
+
+/* Do title và description sẽ reuse nên ghi vào phần main.css */
+
+a{
+    text-decoration: none;
+}

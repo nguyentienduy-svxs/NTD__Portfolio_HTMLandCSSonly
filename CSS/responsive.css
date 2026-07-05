@@ -1,0 +1,118 @@
+/*====================================
+ 
+                 Desktop phổ biến
+
+  ==================================== */
+  @media (max-width: 1536px){
+   .container{
+    max-width: 1440px; /* Là độ rộng tối đa của container khi được dãn ra tối đa là 1440px thui dù thằng màn hình có 1536px lớn hơn, giống facebook*/
+   }
+  }
+
+  @media (max-width: 1440px){
+    .container{
+        max-width: 1028px;
+    }
+  }
+
+  /*====================================
+ 
+                 Tablet và small laptop
+
+  ==================================== */
+
+  @media (max-width: 1280px){
+    .container{
+        max-width: 1024px;
+
+        
+    }
+    .header__container{
+            flex-direction: column;
+        }
+    .header__column--left{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .header__content--left{
+        align-items: center;
+     & p{
+        text-align: center;
+        max-width: 320px;
+     }
+    }
+    .header__column--right{
+        align-items: center;
+        text-align: center;
+    }
+  }
+
+
+
+
+
+  /*====================================
+ 
+                Small Tablet - landscape mode
+  ==================================== */
+
+
+   @media (max-width: 768px){
+    .container{
+        max-width: 640px;
+    }
+
+    /* ABOUT ME */
+    .aboutMe__section{
+        margin: 80px auto;
+    }
+   }
+
+
+
+
+
+
+
+
+
+  /*====================================
+ 
+                Phone
+
+  ==================================== */
+
+
+  @media (max-width: 640px){
+
+    :root{
+        font-size:  14px;
+        line-height: 16px;
+    }
+    .container{
+        max-width: 475px;
+        padding: 0 1rem;
+    }
+
+    header{
+        margin-top: 20px ;
+    }
+
+    .header__badge_container{
+        flex-direction: column;
+    }
+    .aboutMe__container{
+        padding: 1rem;
+        width: 90%;
+        border-radius: 2rem;
+    }
+    .aboutMe__content_container{
+        border-radius: 2rem;
+    }
+    .section__title{
+        text-align: center;
+        font-size: 2rem;
+        line-height: 2.5rem;
+    }
+  }
